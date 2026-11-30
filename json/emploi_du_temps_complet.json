@@ -3871,9 +3871,11 @@
         "course_code": "",
         "course_name": "204_modulaire_salle-Chan",
         "location": "205_modulaire_salle-Chan",
-        "teacher": "501_salle-Chan",
-        "type": "502_salle-Chan",
+        "teacher": "206_modulaire_salle-Chan",
+        "type": "207_modulaire_salle-Chan",
         "groups": [
+            "501_salle-Chan",
+            "502_salle-Chan",
             "702_info_salle-Chan",
             "Amphi G2N_Chan",
             "Amphi_AH_Pierre Cuq_Chan",
@@ -4085,5 +4087,222 @@
         "course_name": "maladies des Ruminants 2",
         "location": "e-learning",
         "teacher": "VET4"
+    },
+    {
+        "date": "2026-12-07",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "title": "Controle intermédiaire - +  salle 103 pour les tiers temps",
+        "course_code": "",
+        "course_name": "078- Anatomie Pathologie et Cancérologie Spéciales",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Nguyen Frédérique",
+        "type": "Contrôle intermédiaire/partiel",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-07",
+        "start_time": "16:00",
+        "end_time": "18:00",
+        "title": "Ophtalmologie : FAQ",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "Deschamps Jack-Yves",
+        "teacher": "CM Zoom",
+        "type": "VET4"
+    },
+    {
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": "12:30",
+        "title": "SI-UE 081",
+        "course_code": "0701",
+        "course_name": "SI1 - stage infirmier 1  (rattaché à l'UE 081)",
+        "location": "Cliniques",
+        "teacher": "VET4-7",
+        "type": "VET4-8"
+    },
+    {
+        "date": "2026-12-08",
+        "start_time": "14:00",
+        "end_time": "14:50",
+        "title": "Pathologie obstétricale",
+        "course_code": "075",
+        "course_name": "- Obstétrique",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Yousef.Samy",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-08",
+        "start_time": "15:00",
+        "end_time": "15:50",
+        "title": "Pathologie obstétricale",
+        "course_code": "075",
+        "course_name": "- Obstétrique",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Yousef.Samy",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-08",
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "title": "Neuropathologie 1",
+        "course_code": "",
+        "course_name": "078- Anatomie Pathologie et Cancérologie Spéciales",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Colle Marie-Anne",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "08:30",
+        "end_time": "10:25",
+        "title": "Diagnosttic différentiel ds anémies des bovins -",
+        "course_code": "071",
+        "course_name": "maladies des Ruminants 2",
+        "location": "204_modulaire_salle-Chan",
+        "teacher": "aurore.boishardy",
+        "type": "TD",
+        "groups": [
+            "VET4-7",
+            "VET4-8"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "14:00",
+        "end_time": "14:50",
+        "title": "Neurologie",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Dutil Guillaume",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "15:05",
+        "end_time": "15:55",
+        "title": "Neurologie",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Dutil Guillaume",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "title": "Oncologie 4 chimiothérapie : bases pratiques et cadre règlementaire",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Ibisch Catherine",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "17:00",
+        "end_time": "17:50",
+        "title": "Pathologie néonatale",
+        "course_code": "075",
+        "course_name": "- Obstétrique",
+        "location": "Amphi_AH_Pierre Cuq_Chan",
+        "teacher": "Briand-Amirat Lamia",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-09",
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "title": "TEST auto formation de révisions",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "Sénécat Odile",
+        "teacher": "Travail personnel",
+        "type": "VET4"
+    },
+    {
+        "date": "2026-12-11",
+        "start_time": "08:30",
+        "end_time": "10:25",
+        "title": "Otologie-",
+        "course_code": "077",
+        "course_name": "- Pathologie des carnivores 1",
+        "location": "205_modulaire_salle-Chan",
+        "teacher": "Bruet vincent",
+        "type": "TD",
+        "groups": [
+            "VET4-7",
+            "VET4-8"
+        ]
+    },
+    {
+        "date": "2026-12-11",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "title": "Neuropathologie 1",
+        "course_code": "",
+        "course_name": "078- Anatomie Pathologie et Cancérologie Spéciales",
+        "location": "Amphi G2S_Chan",
+        "teacher": "Colle Marie-Anne",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-11",
+        "start_time": "15:05",
+        "end_time": "15:55",
+        "title": "Neuropathologie 2",
+        "course_code": "",
+        "course_name": "078- Anatomie Pathologie et Cancérologie Spéciales",
+        "location": "Amphi G2S_Chan",
+        "teacher": "Colle Marie-Anne",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
+    },
+    {
+        "date": "2026-12-11",
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "title": "Pathologie métabolique des bovins 2",
+        "course_code": "071",
+        "course_name": "maladies des Ruminants 2",
+        "location": "Amphi G2S_Chan",
+        "teacher": "Guatteo Raphaël",
+        "type": "CM",
+        "groups": [
+            "VET4"
+        ]
     }
 ]
